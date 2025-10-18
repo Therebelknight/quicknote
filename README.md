@@ -1,15 +1,15 @@
-#Overview
+# Overview
 A simple cli utility to take down quick notes
 
-#Dependcies
+# Dependcies
 - less
 - grep
 
-#Features
+# Features
 - Implements pagination with the help of less
 - Implements searching with the help of grep
 
-#Instructions
+# Instructions
 1.
 ```
 git clone https://github.com/Therebelknight/quicknotes.git
